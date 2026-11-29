@@ -6,7 +6,7 @@ tags:
   - pivot
   - strategy
   - fail
-gist: 
+gist: https://gist.github.com/kianhub/924c4b6f5fcd9b3e3dda493977598b57
 ---
 
 # ep 05 · the invite
