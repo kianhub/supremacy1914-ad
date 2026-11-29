@@ -45,4 +45,4 @@ colorado hears from us once, in german, around 7am: omaha down, nebraska next. n
 
 omaha is finished. the next neighbor logs in. day 8 starts with a merge and a scouting job.
 
-daily post: [2026-11-27](../posts/2026-11-27.md)
+daily post: [2026-11-27](../posts/2026-11-27.md) · next: [ep 05](ep-05-the-invite.md)
