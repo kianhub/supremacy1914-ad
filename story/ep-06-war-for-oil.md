@@ -6,7 +6,7 @@ tags:
   - pivot
   - strategy
   - fail
-gist: GIST_URL
+gist: https://gist.github.com/kianhub/1d50fcd758846eae5c499655b7fa980b
 ---
 
 # ep 06 · war for oil

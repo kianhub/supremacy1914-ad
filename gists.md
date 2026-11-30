@@ -9,3 +9,4 @@ gist mirrors of the daily posts.
 | 2026-11-26 | #strategy #fail #win #metrics | first conquest, then a day of trading provinces with omaha | [gist](https://gist.github.com/kianhub/24edd71bc6fd0a8de47cdef2efb23c7b) |
 | 2026-11-27 | #strategy #win #fail #metrics | omaha falls, nebraska turns out to be human, the war waits | [gist](https://gist.github.com/kianhub/77c8f92c18603f8e4f232901841168ca) |
 | 2026-11-28 | #strategy #pivot #fail #metrics | nebraska sends an invite, the ally says wait, and everything runs on oil | [gist](https://gist.github.com/kianhub/924c4b6f5fcd9b3e3dda493977598b57) |
+| 2026-11-29 | #strategy #pivot #fail #metrics | war on missouri for oil, then south dakota instead | [gist](https://gist.github.com/kianhub/1d50fcd758846eae5c499655b7fa980b) |
