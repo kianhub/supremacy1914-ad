@@ -9,3 +9,4 @@
 {"ts":"2026-11-30T03:30:00-06:00","event":"decision","decision":"2nd inf div (22 units, hp 230/440) redirected from la plata march to omaha, eta 06:44 CT","why":"kian's order: drop missouri, focus south dakota; regroup with 5th div","source":"journal","timezone":"America/Chicago"}
 {"ts":"2026-11-30T03:30:00-06:00","event":"armies","stacks":{"2nd div pattonsburg->omaha":22,"6th topeka":17,"5th div omaha":11,"1st topeka":10,"8th bde colby":8,"7th bde stafford":5},"source":"journal","timezone":"America/Chicago"}
 {"ts":"2026-11-30T03:30:00-06:00","event":"decision","decision":"no market buys; coalition invite left open per kian","source":"journal","timezone":"America/Chicago"}
+{"ts":"2026-11-30T05:57:00-06:00","event":"infra","note":"game tab lost in box browser; standing recovery rule written: resume the single listed round, verify nation kansas, join no other game","source":"journal","timezone":"America/Chicago"}
