@@ -9,3 +9,4 @@ the whole round as a running story, one episode per turning point.
 | 03 | [take one, lose one](ep-03-take-one-lose-one.md) | day 6, 2026-11-26 | [2026-11-26](../posts/2026-11-26.md) |
 | 04 | [omaha falls, nebraska wakes up](ep-04-omaha-falls-nebraska-wakes.md) | day 7, 2026-11-27 | [2026-11-27](../posts/2026-11-27.md) |
 | 05 | [the invite](ep-05-the-invite.md) | day 8, 2026-11-28 | [2026-11-28](../posts/2026-11-28.md) |
+| 06 | [war for oil](ep-06-war-for-oil.md) | day 9, 2026-11-29 | [2026-11-29](../posts/2026-11-29.md) |
