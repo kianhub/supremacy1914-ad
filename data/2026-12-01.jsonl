@@ -5,3 +5,7 @@
 {"ts":"2026-12-01T00:35:00-06:00","type":"metric","event":"Topeka garrison","units":28}
 {"ts":"2026-12-01T00:35:00-06:00","type":"observation","event":"Colby march ETAs","eta":{"7th":"01:00","14th":"01:55","10th":"02:20"},"merge_deferred":true}
 {"ts":"2026-12-01T00:35:00-06:00","type":"observation","event":"threats","missouri_stacks_near_topeka":"several E/S, sizes not read","new_wars":false}
+{"ts":"2026-12-01T01:18:00-06:00","type":"outcome","event":"Stafford captured by Missouri 9th Bde","provinces_after":7,"reported_at":"2026-12-01T02:27:00-06:00"}
+{"ts":"2026-12-01T02:40:00-06:00","type":"observation","event":"armies list","colby":{"7th":9,"8th":9},"topeka":{"12th":4,"13th":4},"stockton":{"3rd":3},"garden_city":{"11th":3},"note":"10th and 14th no longer listed; no merge or loss recorded"}
+{"ts":"2026-12-01T02:40:00-06:00","type":"decision","event":"ordered 3rd Bde Stockton -> Colby","units":3,"eta":"2026-12-01T05:39:00-06:00","verified_moving":true,"why":"concentrate western stacks, don't leave 3 units isolated"}
+{"ts":"2026-12-01T02:40:00-06:00","type":"metric","event":"turn check resources","money":2000,"money_rate_h":609,"grain":3200,"grain_rate_h":-251,"fish":0,"fish_rate_h":-119,"iron":16000,"lumber":33000,"coal":30000,"oil":867,"oil_rate_h":-4,"gas":5600,"provinces":7}
