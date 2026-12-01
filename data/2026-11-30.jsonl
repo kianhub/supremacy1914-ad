@@ -54,3 +54,8 @@
 {"ts":"2026-11-30T21:29:00-06:00","type":"decision","event":"bought 170 fish @23.2 on market","cost_incl_fee":4339,"confirmed":true,"money_after":4600,"why":"fish at 0 hurts morale"}
 {"ts":"2026-11-30T21:29:00-06:00","type":"observation","event":"Stafford->Colby march confirmed","eta":{"7th":"03:20","14th":"04:17","10th":"04:44"},"units":9}
 {"ts":"2026-11-30T21:29:00-06:00","type":"observation","event":"threats","missouri_stack_into_topeka":7,"topeka_defenders":29,"missouri_near_stafford":"~17 + ~6","missouri_ne_edge":6}
+{"ts":"2026-11-30T23:40:00-06:00","type":"observation","event":"read-only check, no orders","provinces":8,"new_messages":false}
+{"ts":"2026-11-30T23:40:00-06:00","type":"outcome","event":"Missouri LB 1 brigade destroyed at Topeka","side":"missouri"}
+{"ts":"2026-11-30T23:40:00-06:00","type":"metric","event":"Topeka garrison","units":28,"breakdown":{"1st_div":20,"12th":4,"13th":4},"morale_pct":96,"adjacent_missouri_stacks":[6,17]}
+{"ts":"2026-11-30T23:40:00-06:00","type":"observation","event":"Stafford->Colby march time left","time_left":{"7th":"01:07","14th":"02:04","10th":"02:31"}}
+{"ts":"2026-11-30T23:35:00-06:00","type":"metric","event":"resources from screenshot header","source":"shots/2026-11-30_2335_day10_topeka-attack.webp","money":6300,"money_rate_h":758,"grain":4100,"grain_rate_h":-310,"fish":0,"fish_rate_h":-135,"oil":891,"oil_rate_h":-11,"iron":15000,"lumber":35000,"coal":30000,"gas":5600}
