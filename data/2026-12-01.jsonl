@@ -16,3 +16,7 @@
 {"ts":"2026-12-01T06:35:00-06:00","type":"metric","event":"army positions","colby_units":22,"topeka_units":28,"la_plata_2nd_div":23,"omaha_5th_div":11,"garden_city_11th":3,"orders_executed":0}
 {"ts":"2026-12-01T06:35:00-06:00","type":"decision","event":"no market buy","why":"money 2.3k below 2.5k threshold; grain (~9h left) to be bought first, then fish"}
 {"ts":"2026-12-01T06:35:00-06:00","type":"outcome","event":"colby merge not done","why":"no merge control found (only move/attack/split); co-located stacks fight together anyway"}
+{"ts":"2026-12-01T09:20:00-06:00","type":"metric","day":11,"provinces":7,"money":3993,"money_per_h":609,"grain":1613,"grain_per_h":-251,"grain_hours_left":6.4,"fish":0,"fish_per_h":-119,"iron":16000,"lumber":33000,"coal":31000,"oil":840,"oil_per_h":-4,"gas":5800,"topeka_units":28,"colby_units":22,"la_plata_2nd_div":23,"omaha_5th_div":11,"garden_city_11th":3}
+{"ts":"2026-12-01T09:20:00-06:00","type":"decision","event":"market buy 70 grain @25.9","cost":1995,"status":"Executed","why":"grain ~6h from zero; starvation hits morale; money over 2.5k floor"}
+{"ts":"2026-12-01T09:20:00-06:00","type":"outcome","event":"missouri stack sizes read","adjacent_topeka":[1,1,2,1,7],"further_out":[8,4,1,5],"inside_west_near_colby":[17,4]}
+{"ts":"2026-12-01T09:20:00-06:00","type":"decision","event":"hold topeka and colby, no attacks","why":"no favorable attack; colby 22u should hold vs 17"}
