@@ -44,3 +44,5 @@ so kansas ends day 9 at war with a country it isn't fighting. no battles, no los
 still no coalition with colorado. the split, the shared maps, the right of way, and now the same target.
 
 daily post: [2026-11-29](../posts/2026-11-29.md)
+
+next: [ep 07, winning fights, losing land](ep-07-winning-fights-losing-land.md)
