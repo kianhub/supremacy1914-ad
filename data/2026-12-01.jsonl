@@ -25,3 +25,7 @@
 {"ts":"2026-12-01T11:11:00-06:00","type":"metric","event":"resources","money_k":2,"money_per_h":531,"grain_k":1.2,"grain_per_h":-234,"fish":0,"fish_per_h":-102,"iron_k":17,"lumber_k":32,"gold":33098,"kansas_provinces":6}
 {"ts":"2026-12-01T11:11:00-06:00","type":"outcome","event":"threats read","mo_14th_bde":{"units":4,"target":"stockton","eta":"11:35 CT"},"mo_1st_bde":{"units":8,"target":"concordia","eta":"14:26 CT"}}
 {"ts":"2026-12-01T11:35:00-06:00","type":"outcome","event":"province lost: stockton","taken_by":"MO 14th Bde","kansas_provinces":5,"source":"12:10 CT threat watch"}
+{"ts":"2026-12-01T12:23:00-06:00","type":"metric","event":"resources","money_k":1.4,"money_per_h":446,"grain":959,"grain_per_h":-218,"grain_hours_left":4.4,"fish":0,"fish_per_h":-85,"oil":855,"oil_per_h":18,"gold":33098,"kansas_provinces":5,"losses_kansas_k":26,"losses_missouri_k":59}
+{"ts":"2026-12-01T12:23:00-06:00","type":"decision","event":"no stockton retake","target":{"holder":"MO 4u","morale_pct":25},"why":"MO ~17-stack at garden city adjacent to colby; emptying colby risks it and the 22u"}
+{"ts":"2026-12-01T12:23:00-06:00","type":"decision","event":"grain buy skipped (money < 2.5k); plan to buy below floor at next check","why":"grain ~4.4h from zero"}
+{"ts":"2026-12-01T12:23:00-06:00","type":"outcome","event":"threats read","mo_1st_bde":{"units":8,"location":"concordia province","eta":"14:26 CT"},"mo_2nd_army":{"units":"hidden (~17)","location":"garden city, adjacent to colby"}}
