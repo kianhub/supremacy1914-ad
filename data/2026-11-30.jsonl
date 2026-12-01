@@ -45,3 +45,7 @@
 {"ts":"2026-11-30T18:21:00-06:00","type":"decision","event":"re-issued 9th Bde move Wichita -> Stafford","why":"save 3 units from Missouri 2nd Div (17u)"}
 {"ts":"2026-11-30T18:32:00-06:00","type":"outcome","event":"9th Bde destroyed at Wichita by Missouri 2nd Inf Div","units_lost":3,"evacuation":"failed","reported_at":"2026-11-30T19:45:00-06:00"}
 {"ts":"2026-11-30T19:45:00-06:00","type":"observation","event":"threat watch, no orders","wichita_lost_reported":false,"topeka_loss_reported":false,"new_wars":false,"missouri_stacks_near_eureka_wichita":"7-12 units","provinces":"unconfirmed"}
+{"ts":"2026-11-30T19:46:00-06:00","type":"outcome","event":"Wichita captured by Missouri","reported_at":"2026-11-30T20:40:00-06:00","bot_warning":false}
+{"ts":"2026-11-30T20:28:00-06:00","type":"decision","event":"ordered 7th (5u), 10th (2u), 14th (2u) Bde Stafford -> Colby, separate orders, not merged","units_moved":9,"why":"save 9 units from Missouri 2nd Div (17u) after Wichita fell"}
+{"ts":"2026-11-30T20:28:00-06:00","type":"metric","event":"province count","provinces":8}
+{"ts":"2026-11-30T20:40:00-06:00","type":"observation","event":"threat watch, no orders","new_wars":false,"topeka_loss_reported":false}
