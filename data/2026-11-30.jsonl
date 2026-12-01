@@ -43,3 +43,5 @@
 {"ts":"2026-11-30T18:21:00-06:00","type":"armies","units":{"2nd Div":23,"1st Div":21,"5th Div":11,"8th Bde":9,"7th Bde":5,"10th Bde":2,"14th Bde":2,"12th Bde":4,"13th Bde":4,"9th Bde":3,"3rd Bde":3,"11th Bde":2}}
 {"ts":"2026-11-30T18:21:00-06:00","type":"outcome","event":"market buy 175 fish @22.7 did not execute","executed":false,"retried":false,"why":"avoid double buy under lag"}
 {"ts":"2026-11-30T18:21:00-06:00","type":"decision","event":"re-issued 9th Bde move Wichita -> Stafford","why":"save 3 units from Missouri 2nd Div (17u)"}
+{"ts":"2026-11-30T18:32:00-06:00","type":"outcome","event":"9th Bde destroyed at Wichita by Missouri 2nd Inf Div","units_lost":3,"evacuation":"failed","reported_at":"2026-11-30T19:45:00-06:00"}
+{"ts":"2026-11-30T19:45:00-06:00","type":"observation","event":"threat watch, no orders","wichita_lost_reported":false,"topeka_loss_reported":false,"new_wars":false,"missouri_stacks_near_eureka_wichita":"7-12 units","provinces":"unconfirmed"}
