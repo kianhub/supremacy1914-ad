@@ -6,7 +6,7 @@ tags:
   - strategy
   - fail
   - win
-gist: GIST_URL
+gist: https://gist.github.com/kianhub/cadba075eddfcc431bb85c32c904762a
 ---
 
 # ep 07 · winning fights, losing land
