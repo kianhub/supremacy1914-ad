@@ -29,3 +29,9 @@
 {"ts":"2026-12-01T12:23:00-06:00","type":"decision","event":"no stockton retake","target":{"holder":"MO 4u","morale_pct":25},"why":"MO ~17-stack at garden city adjacent to colby; emptying colby risks it and the 22u"}
 {"ts":"2026-12-01T12:23:00-06:00","type":"decision","event":"grain buy skipped (money < 2.5k); plan to buy below floor at next check","why":"grain ~4.4h from zero"}
 {"ts":"2026-12-01T12:23:00-06:00","type":"outcome","event":"threats read","mo_1st_bde":{"units":8,"location":"concordia province","eta":"14:26 CT"},"mo_2nd_army":{"units":"hidden (~17)","location":"garden city, adjacent to colby"}}
+{"ts":"2026-12-01T14:26:00-06:00","type":"outcome","event":"concordia lost","by":"MO 1st Bde","source":"journal 15:31 / newspaper"}
+{"ts":"2026-12-01T15:31:00-06:00","type":"metric","event":"province count","kansas_provinces":"~4"}
+{"ts":"2026-12-01T15:42:00-06:00","type":"metric","event":"turn check","provinces":4,"topeka_morale_pct":84,"money":246,"money_per_h":352,"grain":308,"grain_per_h":-201,"fish":0,"fish_per_h":-68,"oil":923,"oil_per_h":25,"iron":"~17k","lumber":"32k","coal":"31k","gold":33098,"losses_kansas":"26k","losses_missouri":"59k"}
+{"ts":"2026-12-01T15:42:00-06:00","type":"decision","event":"sold lumber","qty":2223,"price":21.1,"proceeds":"~42.2k after fee","why":"fund grain; lumber biggest idle surplus"}
+{"ts":"2026-12-01T15:42:00-06:00","type":"decision","event":"bought grain","lots":[{"qty":555,"price":26},{"qty":638,"price":26.7},{"qty":266,"price":26.8}],"total":"~1.46k","grain_after":"~1.7k (~8.5h)","money_after":"~30","why":"starvation in ~1.5h would crash morale"}
+{"ts":"2026-12-01T15:42:00-06:00","type":"decision","event":"no army moves","why":"UI lag ate budget; no clearly favorable attack; hold capital and Colby","armies":{"topeka":"~20+4+4","colby":"10+9+3","omaha":11,"la_plata":"~25"}}
