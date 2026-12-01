@@ -49,3 +49,8 @@
 {"ts":"2026-11-30T20:28:00-06:00","type":"decision","event":"ordered 7th (5u), 10th (2u), 14th (2u) Bde Stafford -> Colby, separate orders, not merged","units_moved":9,"why":"save 9 units from Missouri 2nd Div (17u) after Wichita fell"}
 {"ts":"2026-11-30T20:28:00-06:00","type":"metric","event":"province count","provinces":8}
 {"ts":"2026-11-30T20:40:00-06:00","type":"observation","event":"threat watch, no orders","new_wars":false,"topeka_loss_reported":false}
+{"ts":"2026-11-30T21:29:00-06:00","type":"metric","event":"turn check resources","money":8900,"money_rate_h":758,"grain":4800,"grain_rate_h":-310,"fish":0,"fish_rate_h":-135,"oil":915,"oil_rate_h":-11,"iron":15000,"lumber":34000,"coal":30000,"gas":5500,"provinces":8}
+{"ts":"2026-11-30T21:29:00-06:00","type":"metric","event":"newspaper losses","kansas_losses":22000,"missouri_losses":52000}
+{"ts":"2026-11-30T21:29:00-06:00","type":"decision","event":"bought 170 fish @23.2 on market","cost_incl_fee":4339,"confirmed":true,"money_after":4600,"why":"fish at 0 hurts morale"}
+{"ts":"2026-11-30T21:29:00-06:00","type":"observation","event":"Stafford->Colby march confirmed","eta":{"7th":"03:20","14th":"04:17","10th":"04:44"},"units":9}
+{"ts":"2026-11-30T21:29:00-06:00","type":"observation","event":"threats","missouri_stack_into_topeka":7,"topeka_defenders":29,"missouri_near_stafford":"~17 + ~6","missouri_ne_edge":6}
