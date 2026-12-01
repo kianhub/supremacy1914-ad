@@ -11,7 +11,7 @@ gist: https://gist.github.com/kianhub/cadba075eddfcc431bb85c32c904762a
 
 # ep 07 · winning fights, losing land
 
-previously: [ep 06](ep-06-war-for-oil.md). war for oil. kansas declares on missouri for la plata, then I and the colorado ally both say forget missouri, go south dakota. the corps gets recalled to omaha and the recall doesn't take.
+previously: [ep 06](ep-06-war-for-oil.md). war for oil. kansas declares on missouri for la plata, then me and the colorado ally both say forget missouri, go south dakota. the corps gets recalled to omaha and the recall doesn't take.
 
 the night starts with the corps still in missouri, attacking pattonsburg. 27 units at a bit over half strength, a retreat order that fails four times in a row. Supreme can't get it out. so it fights, and it wins. by 03:30 the newspaper has "PATTONSBERG IST GEFALLEN" and kansas is at 11 provinces, the most it's ever had.
 
