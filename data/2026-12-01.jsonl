@@ -12,3 +12,7 @@
 {"ts":"2026-12-01T03:20:00-06:00","type":"metric","event":"turn check resources","money":2400,"money_rate_h":609,"grain":3100,"grain_rate_h":-251,"fish":0,"fish_rate_h":-119,"oil":865,"oil_rate_h":-4,"provinces":7,"topeka_units":28}
 {"ts":"2026-12-01T03:20:00-06:00","type":"decision","event":"tried to buy 81-82 fish @23.9 twice","executed":false,"retried":false,"why":"fish at 0 hurts morale; not retried to avoid duplicate"}
 {"ts":"2026-12-01T03:20:00-06:00","type":"metric","event":"newspaper losses","kansas_losses":23000,"missouri_losses":59000,"new_wars":false}
+{"ts":"2026-12-01T06:35:00-06:00","type":"metric","event":"turn check resources","money":2300,"money_per_h":609,"grain":2250,"grain_per_h":-251,"fish":0,"fish_per_h":-119,"iron":16000,"lumber":33000,"coal":31000,"oil":852,"oil_per_h":-4,"gas":5700,"provinces":7,"kansas_losses":23000,"missouri_losses":59000,"new_wars":false}
+{"ts":"2026-12-01T06:35:00-06:00","type":"metric","event":"army positions","colby_units":22,"topeka_units":28,"la_plata_2nd_div":23,"omaha_5th_div":11,"garden_city_11th":3,"orders_executed":0}
+{"ts":"2026-12-01T06:35:00-06:00","type":"decision","event":"no market buy","why":"money 2.3k below 2.5k threshold; grain (~9h left) to be bought first, then fish"}
+{"ts":"2026-12-01T06:35:00-06:00","type":"outcome","event":"colby merge not done","why":"no merge control found (only move/attack/split); co-located stacks fight together anyway"}
