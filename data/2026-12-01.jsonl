@@ -21,3 +21,7 @@
 {"ts":"2026-12-01T09:20:00-06:00","type":"outcome","event":"missouri stack sizes read","adjacent_topeka":[1,1,2,1,7],"further_out":[8,4,1,5],"inside_west_near_colby":[17,4]}
 {"ts":"2026-12-01T09:20:00-06:00","type":"decision","event":"hold topeka and colby, no attacks","why":"no favorable attack; colby 22u should hold vs 17"}
 {"ts":"2026-12-01T10:41:00-06:00","type":"outcome","event":"province lost: garden city","unit_destroyed":"11th bde (3u)","taken_by":"MO 2nd Div","kansas_provinces":6,"source":"newspaper, read at 11:11 CT check"}
+{"ts":"2026-12-01T11:11:00-06:00","type":"decision","event":"no counterattack after garden city loss; concentrate western stack at colby","why":"hold colby + topeka; kian: whatever saves us","colby_stacks":{"8th_div":10,"7th_bde":9,"3rd_bde":3},"topeka":{"1st_div":20,"12th":4,"13th":4}}
+{"ts":"2026-12-01T11:11:00-06:00","type":"metric","event":"resources","money_k":2,"money_per_h":531,"grain_k":1.2,"grain_per_h":-234,"fish":0,"fish_per_h":-102,"iron_k":17,"lumber_k":32,"gold":33098,"kansas_provinces":6}
+{"ts":"2026-12-01T11:11:00-06:00","type":"outcome","event":"threats read","mo_14th_bde":{"units":4,"target":"stockton","eta":"11:35 CT"},"mo_1st_bde":{"units":8,"target":"concordia","eta":"14:26 CT"}}
+{"ts":"2026-12-01T11:35:00-06:00","type":"outcome","event":"province lost: stockton","taken_by":"MO 14th Bde","kansas_provinces":5,"source":"12:10 CT threat watch"}
