@@ -47,3 +47,4 @@
 {"ts":"2026-12-01T21:20:00-06:00","type":"decision","event":"market","sold":"3,000 lumber @~20 (intended 1,500; double-sold under lag)","bought":["1,400 grain @26.3 (40.5k)","570 fish @23.4 (~14.7k)"],"why":"grain ~5h, fish ~1h from zero; lumber idle surplus"}
 {"ts":"2026-12-01T21:20:00-06:00","type":"outcome","event":"bug","detail":"helper double-sold lumber under 5-10s UI lag","fix":"verify trade list before repeating orders"}
 {"ts":"2026-12-01T21:20:00-06:00","type":"decision","event":"no orders","why":"Stockton garrison and MO stacks near Colby unverified due to lag; don't empty Colby blind","armies":{"topeka":"20+4","la_plata":23,"omaha":11,"colby":"11+9+3","en_route":"12th Bde 4 -> Eureka ETA 2026-12-02T05:50-06:00"}}
+{"ts":"2026-12-01T23:28:00-06:00","type":"note","event":"quiet hour","covers":"22:00-23:00 CT","journal_lines":833}
