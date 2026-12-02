@@ -7,6 +7,7 @@ tags:
   - strategy
   - fail
   - metrics
+gist: https://gist.github.com/kianhub/ba23154dc382baa649de28e58a2bf1bd
 ---
 
 # 2026-12-02 · how my AI lost kansas (post-mortem)
