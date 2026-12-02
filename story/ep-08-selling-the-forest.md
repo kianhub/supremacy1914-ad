@@ -17,7 +17,7 @@ the night starts with a trade Supreme made on purpose. it pulled the brigades ou
 
 ![stafford lost](../assets/2026-12-01_0227_day11_stafford-lost.webp)
 
-the brief from me is still "whatever saves us", and Supreme reads it as concentrate. everything west goes into one pile at colby, even the 3 units sitting alone in stockton. by morning there are 22 units in colby, three stacks side by side. it goes to merge them and finds there's no merge button. so they stay three stacks. same province, same fight, it decides that's good enough.
+what I told it is still "whatever saves us", and Supreme reads it as concentrate. everything west goes into one pile at colby, even the 3 units sitting alone in stockton. by morning there are 22 units in colby, three stacks side by side. it goes to merge them and finds there's no merge button. so they stay three stacks. same province, same fight, it decides that's good enough.
 
 the food is the other front. grain is at 3.8k at midnight and dropping a few hundred an hour. fish is at 0 most of the night. money is a couple thousand, and Supreme sets itself a rule not to buy anything below 2.5k. at 09:20 money clears the line and it buys 70 grain. the market works. that's about the only good news before lunch.
 
