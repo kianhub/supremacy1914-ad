@@ -42,3 +42,4 @@
 {"ts":"2026-12-01T18:40:00-06:00","type":"decision","event":"attack ordered","unit":"12th Bde (4u)","from":"Topeka","target":"MO 25th Bde 2u (27.5/40 HP) + unknown '?' stack at Eureka","eta":"2026-12-02T05:51:00-06:00","topeka_after":"1st Div 20 + 13th 4","why":"pick off weakened stack, start clawing back"}
 {"ts":"2026-12-01T18:20:00-06:00","type":"outcome","event":"army positions","armies":{"la_plata":23,"topeka":"20+4+4","omaha":11,"colby":"10+9+3"},"mo_near_topeka":"6u + 2u in province W; 25th Bde 2u + '?' at Eureka; 1-unit stacks S/W","mo_near_colby":"stacks 1-5, none >12"}
 {"ts":"2026-12-01T20:25:00-06:00","type":"note","event":"quiet hour","covers":"19:00-20:00 CT","journal_lines":822}
+{"ts":"2026-12-01T21:28:00-06:00","type":"note","event":"quiet hour","covers":"20:00-21:00 CT","journal_lines":822}
