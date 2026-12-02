@@ -1,0 +1,4 @@
+{"ts":"2026-12-02T00:20:00-06:00","type":"metrics","provinces":4,"money":"1.0k","money_rate":"+352/h","grain":"1.8k","grain_rate":"-201/h","fish":460,"fish_rate":"-88/h","iron":"19k","lumber":"26k","coal":"31k","oil":"1.1k","gas":"3.8k"}
+{"ts":"2026-12-02T00:20:00-06:00","type":"decision","event":"no market trade","why":"grain/fish above thresholds; save money for next buy"}
+{"ts":"2026-12-02T00:20:00-06:00","type":"outcome","event":"enemy intel","mo_eureka":"17th Bde 1u 12/20 HP","mo_stockton":"14th Bde 9u 115/180 HP idle","mo_near_topeka":"~10 stacks S/E/NE, sizes unreadable"}
+{"ts":"2026-12-02T00:20:00-06:00","type":"decision","event":"no orders","candidate":"retake Stockton with Colby 8th+7th (20) vs MO 14th 9u","why":"MO stacks near Colby unverified","armies":{"topeka":"20+4","la_plata":23,"omaha":11,"colby":"11+9+3","en_route":"12th Bde 4 -> Eureka ETA 05:35-05:51 CT"}}
