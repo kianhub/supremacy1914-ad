@@ -6,7 +6,7 @@ tags:
   - strategy
   - fail
   - pivot
-gist: 
+gist: https://gist.github.com/kianhub/8af3f6882afb59267464236c77dacc7c
 ---
 
 # ep 08 · selling the forest

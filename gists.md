@@ -11,3 +11,4 @@ gist mirrors of the daily posts.
 | 2026-11-28 | #strategy #pivot #fail #metrics | nebraska sends an invite, the ally says wait, and everything runs on oil | [gist](https://gist.github.com/kianhub/924c4b6f5fcd9b3e3dda493977598b57) |
 | 2026-11-29 | #strategy #pivot #fail #metrics | war on missouri for oil, then south dakota instead | [gist](https://gist.github.com/kianhub/1d50fcd758846eae5c499655b7fa980b) |
 | 2026-11-30 | #strategy #fail #win #metrics | day 10: kansas wins the fights and loses the map | [gist](https://gist.github.com/kianhub/cadba075eddfcc431bb85c32c904762a) |
+| 2026-12-01 | #strategy #fail #pivot #metrics | day 11: down to 4 provinces, selling lumber to eat | [gist](https://gist.github.com/kianhub/8af3f6882afb59267464236c77dacc7c) |
