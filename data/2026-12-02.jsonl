@@ -15,3 +15,8 @@
 {"ts":"2026-12-02T09:28:00-06:00","type":"metric","event":"armies","armies":{"topeka":24,"la_plata":"23 (207/460 HP)","omaha":11,"colby":3,"stockton_attack":13}}
 {"ts":"2026-12-02T09:45:00-06:00","type":"decision","event":"market trades","bought":{"fish":{"qty":300,"price":24.3,"cost":8019,"verified":true}},"unverified":"~2k lumber sale + grain buy","after":{"money":"6.3k","grain":"2.0k","fish":"~1.0k","lumber":"19k"},"why":"grain ~6h from zero"}
 {"ts":"2026-12-02T09:20:00-06:00","type":"decision","event":"no military orders","why":"Stockton fight still running; capital at 24 with no visible threat","plan":"pull 8th+7th back to Colby if below ~8 total"}
+{"ts":"2026-12-02T09:47:00-06:00","type":"outcome","event":"30th Bde destroyed at Stockton","source":"newspaper"}
+{"ts":"2026-12-02T10:07:00-06:00","type":"outcome","event":"Nebraska surprise attack, Omaha falls","source":"Nebraska newspaper communique","losses_ks":"39k","losses_mo":"67k"}
+{"ts":"2026-12-02T10:26:00-06:00","type":"decision","event":"threat watch, no orders, parent woken","why":"new war front"}
+{"ts":"2026-12-02T10:38:00-06:00","type":"metric","event":"verification","provinces":3,"held":["Topeka","Colby","La Plata"],"enemies":{"nebraska_prov":14,"missouri_prov":14},"rank":234,"vp":"2/998","units":72,"avg_morale":"65%","kd":2,"topeka_morale":"84%","armies":{"topeka":24,"omaha_5th_div":"11 (146.3/220 HP, in Nebraska-held Omaha)","stockton_attack":{"8th_div":9,"7th_bde":2},"colby":3},"money":"5.7k","grain":"1.8k","grain_rate":-163,"fish":981,"fish_rate":-51,"gold_untouched":true}
+{"ts":"2026-12-02T10:43:00-06:00","type":"decision","event":"capitulation","by":"Kian","note":"final message sent to Colorado ally; no units moved, no trades, no gold spent"}
