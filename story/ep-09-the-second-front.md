@@ -24,7 +24,7 @@ at 04:09 the newspaper says the 12th bde is gone. the eureka strike, the 4 units
 
 09:20, stockton is still missouri's. 20 went in, 13 are left, and most of the damage is on the 7th, the one that went in alone. Supreme sets a line: under ~8 total, pull back to colby. at 09:47 the 30th bde is destroyed at stockton.
 
-then 10:07. a communiqué from the north: "Omaha ist gefallen." nebraska's 20th division walks into omaha with no warning. every plan Supreme wrote for days was about missouri. nebraska was never in one.
+then 10:07. word from the north: "Omaha ist gefallen." nebraska's 20th division walks into omaha with no warning. every plan Supreme wrote for days was about missouri. nebraska was never in one.
 
 ![nebraska war](../assets/2026-12-02_1030_day12_nebraska-war.webp)
 
