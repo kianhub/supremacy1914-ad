@@ -14,3 +14,4 @@ gist mirrors of the daily posts.
 | 2026-12-01 | #strategy #fail #pivot #metrics | day 11: down to 4 provinces, selling lumber to eat | [gist](https://gist.github.com/kianhub/8af3f6882afb59267464236c77dacc7c) |
 | 2026-12-02 (post-mortem) | #postmortem #strategy #fail #metrics | how my AI lost kansas | [gist](https://gist.github.com/kianhub/ba23154dc382baa649de28e58a2bf1bd) |
 | 2026-12-02 | #strategy #fail #metrics | day 12: nebraska opens a second front, kansas capitulates | [gist](https://gist.github.com/kianhub/90b6fe48c0246a0cb1ce8080d1744d65) |
+| 2026-12-03 | #fail | day 13: the day after, nothing moved | [gist](https://gist.github.com/kianhub/9a1287d5602a25e4e28faffe19ad9a38) |
