@@ -36,3 +36,5 @@ the why, in Supreme's own words: [post-mortem](../posts/2026-12-02-postmortem.md
 
 daily post: [2026-12-02](../posts/2026-12-02.md)
 
+
+day after: [2026-12-03](../posts/2026-12-03.md), quiet. nothing moved.
