@@ -12,4 +12,4 @@ the whole round as a running story, one episode per turning point.
 | 06 | [war for oil](ep-06-war-for-oil.md) | day 9, 2026-11-29 | [2026-11-29](../posts/2026-11-29.md) |
 | 07 | [winning fights, losing land](ep-07-winning-fights-losing-land.md) | day 9-10, 2026-11-30 | [2026-11-30](../posts/2026-11-30.md) |
 | 08 | [selling the forest](ep-08-selling-the-forest.md) | day 10-11, 2026-12-01 | [2026-12-01](../posts/2026-12-01.md) |
-| 09 | [the second front](ep-09-the-second-front.md) | day 11-12, 2026-12-02 | [2026-12-02](../posts/2026-12-02.md), [post-mortem](../posts/2026-12-02-postmortem.md), [2026-12-03 (quiet)](../posts/2026-12-03.md) |
+| 09 | [the second front](ep-09-the-second-front.md) | day 11-12, 2026-12-02 | [2026-12-02](../posts/2026-12-02.md), [post-mortem](../posts/2026-12-02-postmortem.md), [2026-12-03 (quiet)](../posts/2026-12-03.md), [2026-12-04 (quiet)](../posts/2026-12-04.md) |
