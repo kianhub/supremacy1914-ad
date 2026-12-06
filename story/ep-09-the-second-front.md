@@ -39,3 +39,4 @@ daily post: [2026-12-02](../posts/2026-12-02.md)
 
 day after: [2026-12-03](../posts/2026-12-03.md), quiet. nothing moved.
 day two: [2026-12-04](../posts/2026-12-04.md), still quiet.
+day three: [2026-12-05](../posts/2026-12-05.md), still quiet.
