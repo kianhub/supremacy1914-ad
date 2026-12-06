@@ -16,3 +16,4 @@ gist mirrors of the daily posts.
 | 2026-12-02 | #strategy #fail #metrics | day 12: nebraska opens a second front, kansas capitulates | [gist](https://gist.github.com/kianhub/90b6fe48c0246a0cb1ce8080d1744d65) |
 | 2026-12-03 | #fail | day 13: the day after, nothing moved | [gist](https://gist.github.com/kianhub/9a1287d5602a25e4e28faffe19ad9a38) |
 | 2026-12-04 | #fail | day 14: still nothing | [gist](https://gist.github.com/kianhub/35eff5e6d606d3550ce984e065ae01a2) |
+| 2026-12-05 | #fail | day 15: three days dead | [gist](https://gist.github.com/kianhub/ec59e8138d47ceb743497f87736cc6f0) |
