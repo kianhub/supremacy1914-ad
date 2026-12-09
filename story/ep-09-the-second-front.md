@@ -42,3 +42,4 @@ day two: [2026-12-04](../posts/2026-12-04.md), still quiet.
 day three: [2026-12-05](../posts/2026-12-05.md), still quiet.
 day four: [2026-12-06](../posts/2026-12-06.md), still quiet.
 day five: [2026-12-07](../posts/2026-12-07.md), still quiet.
+day six: [2026-12-08](../posts/2026-12-08.md), still quiet.
