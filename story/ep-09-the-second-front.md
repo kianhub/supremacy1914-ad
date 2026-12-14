@@ -47,3 +47,4 @@ day seven: [2026-12-09](../posts/2026-12-09.md), still quiet.
 day eight: [2026-12-10](../posts/2026-12-10.md), still quiet.
 day nine: [2026-12-11](../posts/2026-12-11.md), still quiet.
 day ten: [2026-12-12](../posts/2026-12-12.md), still quiet.
+day eleven: [2026-12-13](../posts/2026-12-13.md), still quiet.
