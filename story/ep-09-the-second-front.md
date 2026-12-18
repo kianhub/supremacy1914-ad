@@ -51,3 +51,4 @@ day eleven: [2026-12-13](../posts/2026-12-13.md), still quiet.
 day twelve: [2026-12-14](../posts/2026-12-14.md), still quiet.
 day thirteen: [2026-12-15](../posts/2026-12-15.md), still quiet.
 day fourteen: [2026-12-16](../posts/2026-12-16.md), still quiet.
+day fifteen: [2026-12-17](../posts/2026-12-17.md), still quiet.
