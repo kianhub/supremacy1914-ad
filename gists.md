@@ -36,3 +36,4 @@ gist mirrors of the daily posts.
 | 2026-12-22 | #fail | day 32: twenty days dead | [gist](https://gist.github.com/kianhub/20cc6044439ba366c29c0bfc543f3a8a) |
 | 2026-12-23 | #fail | day 33: twenty-one days dead | [gist](https://gist.github.com/kianhub/03fef0ea6b2b27b1449286bb89ce6be8) |
 | 2026-12-24 | #fail | day 34: twenty-two days dead | [gist](https://gist.github.com/kianhub/fdae15652435d46262e19a884cddfdf3) |
+| 2026-12-25 | #fail | day 35: twenty-three days dead | [gist](https://gist.github.com/kianhub/fa8609c8c27d1368336f5db7522f21b4) |
