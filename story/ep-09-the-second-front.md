@@ -65,3 +65,4 @@ day twenty-five: [2026-12-27](../posts/2026-12-27.md), still quiet.
 day twenty-six: [2026-12-28](../posts/2026-12-28.md), still quiet.
 day twenty-seven: [2026-12-29](../posts/2026-12-29.md), still quiet.
 day twenty-eight: [2026-12-30](../posts/2026-12-30.md), still quiet.
+day twenty-nine: [2026-12-31](../posts/2026-12-31.md), still quiet.
